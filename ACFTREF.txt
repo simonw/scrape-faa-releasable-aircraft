@@ -54795,6 +54795,7 @@
 0564336,THOMAS J ALBANO               ,SEAREY LSX          ,4,8 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 0564337,GEORGE W SNYDER               ,SUPER SWIFT         ,4,1 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 0564338,JEFF BERREMAN                 ,BERREMAN PA-22/20   ,4,1 ,1,1,01,004,CLASS 1,0000,               ,                                                  ,
+0564339,TRAVIS SMITH                  ,VANS RV-6           ,4,1 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 056433A,PIERRE VAN WYK                ,VANS RV-7           ,4,1 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 056433B,BRYK STEVEN L                 ,RV-14A              ,4,1 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 056433C,RANDEL B STOVER III           ,SPRINT 2S           ,4,8 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
