@@ -54822,6 +54822,8 @@
 056433X,ROBERT H GREVIN               ,SW-51               ,4,8 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 056433Y,ERNIE J CHAUVIN / ROY P CITRON,LANCAIR 320         ,4,1 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 056433Z,EICHER BRUCE R                ,RV-10               ,4,1 ,1,1,01,004,CLASS 1,0000,               ,                                                  ,
+0564340,SOCIETE NATIONALE INDUSTRIELLE,AS350 B-2           ,6,1 ,1,1,01,006,CLASS 1,0000,               ,                                                  ,
+0564341,SOCIETE NATIONALE INDUSTRIELLE,AS-350 B-2          ,6,3 ,1,0,01,006,CLASS 1,0000,H9EU           ,AIRBUS HELICOPTERS                                ,
 056434A,DARREN ELLIOTT                ,S21                 ,4,1 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 056434B,MARVIN SMITH/STEPHANIE SMITH  ,S-21                ,4,1 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 056434C,JAY BRINKMEYER                ,VANS RV-9A          ,4,1 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
