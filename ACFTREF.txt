@@ -54864,6 +54864,7 @@
 056435D,DAVID KNIPE                   ,SLING HW            ,4,8 ,1,1,01,004,CLASS 1,0000,               ,                                                  ,
 056435E,SIA PELEGRIN                  ,TARRAGON            ,4,8 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 056435F,SCOTTISH AVIATION LTD         ,125                 ,4,1 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
+056435G,REGINALD J ROORDA             ,GLASTAR             ,4,1 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 05643A0,TEN TWO ADVENTURES LLC        ,AL-18               ,4,8 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 05643A1,ADAMS CARL R                  ,THORP T-18          ,4,1 ,1,1,01,002,CLASS 1,0000,               ,                                                  ,
 05643A2,LORRAINE MORRIS               ,N-3-2-W PUP         ,4,1 ,3,1,01,002,CLASS 1,0000,               ,                                                  ,
