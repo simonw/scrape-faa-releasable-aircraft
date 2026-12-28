@@ -73289,6 +73289,7 @@
 06102O6,HEVEN AEROTECH INC            ,Z1                  ,H,10,1,1,05,000,CLASS 1,0000,               ,                                                  ,
 06102O7,MARCELO PENA                  ,1                   ,6,10,1,1,06,000,CLASS 1,0000,               ,                                                  ,
 06102O8,PERENNIAL AUTONOMY LLC        ,RJ2                 ,4,5 ,1,1,01,000,CLASS 1,0000,               ,                                                  ,
+06102O9,OTTO AEROSPACE INC            ,GEOS                ,4,8 ,1,1,01,000,CLASS 1,0000,               ,                                                  ,
 06102OA,WISK AERO LLC                 ,CX6-1A              ,6,10,1,1,12,000,CLASS 1,0000,               ,                                                  ,
 06102OB,FLYING BASKET                 ,FB3                 ,6,10,1,1,08,000,CLASS 1,0000,               ,                                                  ,
 06102OC,JOBY AERO INC                 ,JAI40               ,5,10,1,1,02,000,CLASS 1,0000,               ,                                                  ,
